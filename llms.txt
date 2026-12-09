@@ -27,8 +27,8 @@ Client work, each written up with the problem, the decisions, the measured outco
 - [Thrifty Adventures](https://alroyndhlovu.com/case-studies/thrifty-adventures/) (Jul 2025 – Jan 2026): Lead forms at 3× the LinkedIn norm, and 3.1 million organic views on TikTok.
 - [Filosofee](https://alroyndhlovu.com/case-studies/filosofee/) (2024 – present): A streetwear brand built end to end: sales in month one, then a first wholesale order.
 - [LumiSkin](https://alroyndhlovu.com/case-studies/lumiskin/) (Mar 2026): A premium product site built in a day for under $300, against $6,500+ for a conventional build.
-- [Making content agentically](https://alroyndhlovu.com/case-studies/agentic-content/) (Sep – Oct 2026): A logo, an App Store page, two films and covers, made by directing AI tools.
-- [ISIT on iPhone Duo](https://alroyndhlovu.com/case-studies/isit-iphone-duo/) (Oct 2026): I tested my devotional app against the five poses of Apple's foldable iPhone and redesigned the layouts that broke.
+- [Making content agentically](https://alroyndhlovu.com/case-studies/agentic-content/) (Sep – Oct 2026): A logo redesign, an App Store header, two product promos and Instagram highlights, assembled with AI tools.
+- [ISIT on iPhone Duo](https://alroyndhlovu.com/case-studies/isit-iphone-duo/) (Oct 2026): I adapted my devotional app for iPhone Duo, with a layout system for how the phone opens.
 
 ## Portfolio
 
@@ -53,19 +53,19 @@ Software he owns and shipped end to end. Each entry is the problem, the approach
 - **InSpiritInTruth** (iOS and Android, Live) — Take your faith into your own hands. A devotional app that writes a devotional for what you're going through, alongside the daily readings and the full Bible. There's no feed and no ads.
   - Problem: The devotional has not changed in generations: one text, written for everyone. The communal side of faith is well served. The personal side gets a template.
   - Approach: Share what you're carrying and get a devotional rooted in scripture, fact-checked before you read it. The home screen learns the themes you return to.
-  - Result: 131 active users in the last 28 days, two paying subscribers in its first two months, and a 5.0 App Store rating from six reviews.
+  - Result: 77 accounts since the App Store launch in late August, and 60 of them used it. 117 personal devotionals were generated for 39 people, none of them failing, and 110 were read by 25 people, 4.4 each. 5.0 from five ratings, and the first paying subscriber.
   - Build story: https://alroyndhlovu.com/products/inspiritintruth/
   - Download on the App Store: https://apps.apple.com/app/inspiritintruth-devotional/id6795657774
 - **tapa.** (iOS and Android, Live) — What can I cook with this? Type, say or photograph what's in your kitchen and get a recipe back that fits your diet.
   - Problem: Deciding what to eat is the daily tax on being an adult. Recipe sites answer it with fifty results.
   - Approach: Cook with what you have. Type, talk or snap the fridge; dietary choices are set once and enforced every time.
-  - Result: 47 active users in the last 28 days. The free tier was set from how often people actually cook, not from hope, so the upgrade lands at a real moment of need.
+  - Result: 219 accounts since launch, and 156 of them arrived in the last four weeks, organically through Google Play with no paid spend. Signups went 19, 28, 67, then 100 in the first nine days of December. 258 recipes were cooked by 71 people, 2.65 each. First paying subscriber.
   - Build story: https://alroyndhlovu.com/products/tapa/
   - Download on the App Store: https://apps.apple.com/app/tapa-cook-what-you-have/id6795631556
 - **CaughtSlipping** (Chrome extension, Live) — The browser extension that calls you out. A Chrome extension that tracks where your browsing time goes, calls out procrastination and warns you when you're overworking. All data stays on your device.
   - Problem: Screen-time tools live on the phone and only nag the distracted. The browser is where work and distraction both happen, and nobody warns the overworked.
   - Approach: Hold both accountable: track where the hours go and call you out, then flip to Caught Grinding when productive turns into overworking.
-  - Result: 183 installs and one uninstall in its first six months: 99% kept it. No account, no server, everything stays on your device.
+  - Result: No account, no server, no telemetry: every hour it tracks stays in chrome.storage. Four weekly users in its first four months, and all four keep it enabled.
   - Build story: https://alroyndhlovu.com/products/caughtslipping/
   - Get it on the Chrome Web Store: https://chromewebstore.google.com/detail/ncepfdipljmhbhehjegfemndcgaclnlg
 - **Hakkan** (Web, Beta) — Worth listening to. A research and writing assistant. It gathers what people are saying about a topic into a cited report, then helps you write from it in your own voice.
