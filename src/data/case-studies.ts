@@ -1111,7 +1111,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: "Three InSpiritInTruth screens: the devotionals library, the home screen, and the in-app Bible.",
     },
     summary:
-      "A devotional app that writes a devotional for what you're going through and checks every scripture reference. 60 of its 77 accounts have used it, and every one of 117 generations succeeded.",
+      "A devotional app that writes a devotional for what you're going through and checks every scripture reference. 76 of its 94 readers have used it, and 110 devotionals were finished.",
     description:
       "Made for people at every stage of faith. It keeps the shared daily readings and adds personal devotionals.",
     tags: ["Product build", "Personalisation", "UX", "AI engineering"],
@@ -1186,25 +1186,26 @@ export const CASE_STUDIES: CaseStudy[] = [
         kind: "metrics",
         heading: "Early signal",
         intro:
-          "It's early, and the main question is whether people want a devotional written for them.",
+          "The question was whether people want a devotional written for them. The numbers answer it, and they show the app being used rather than installed.",
         items: [
           {
-            value: "77",
-            label: "Accounts since launch",
-            context: "App Store, from 27 August to 9 December 2026.",
+            value: "94",
+            label: "Readers signed up",
+            context:
+              "77 since the App Store launch on 27 August 2026; 17 from testing earlier builds.",
           },
           {
-            value: "60",
-            label: "Of them used it",
-            context: "78% of accounts activated; 25 people read 110 devotionals between them.",
+            value: "76",
+            label: "Used the app",
+            context: "81% of the 94. They finished 110 devotionals.",
           },
           {
             value: "117",
-            label: "Generations, none failed",
-            context: "Personal devotionals written for 39 people, each verified against scripture.",
+            label: "Devotionals written",
+            context: "For 39 readers; every one fact-checked against live search, and none failed.",
           },
         ],
-        footnote: "Supabase, PostHog and App Store Connect, as of 9 December 2026.",
+        footnote: "Supabase and App Store Connect, as of 9 December 2026.",
       },
       {
         id: "screens",
@@ -1255,7 +1256,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: "Three tapa. screens: entering what is in the fridge, the home screen, and a finished recipe.",
     },
     summary:
-      "A recipe app that suggests one meal from the ingredients you have, within your dietary rules.",
+      "A recipe app that suggests one meal from the ingredients you have, within your dietary rules. 220 accounts, 215 of them after the 8 September Google Play launch, with no paid spend.",
     description:
       "It answers one question: “What can I cook with this?” Type, say or photograph your ingredients and get one recipe back.",
     tags: ["Product build", "UX", "Simplicity", "Pricing"],
@@ -1348,22 +1349,23 @@ export const CASE_STUDIES: CaseStudy[] = [
         kind: "metrics",
         heading: "Early signal",
         intro:
-          "Three months in, the question is whether anyone finds it. Through Google Play, with no paid spend, they are.",
+          "Three months in, the question is whether anyone finds it. Google Play answers that: no paid spend, and the biggest month yet is nine days old.",
         items: [
           {
-            value: "219",
+            value: "220",
             label: "Accounts",
-            context: "204 of them since the store launch on 8 September 2026.",
+            context:
+              "No paid spend. 215 of them arrived after the 8 September 2026 Google Play launch.",
           },
           {
-            value: "71%",
-            label: "Arrived in the last four weeks",
-            context: "156 of the 219 accounts, with no paid spend.",
+            value: "101",
+            label: "Joined in the first 9 days of December",
+            context: "September had 19, October 28 and November 67.",
           },
           {
             value: "258",
             label: "Recipes generated",
-            context: "By 71 people, 2.65 recipes each.",
+            context: "By 75 accounts; 57 of them generated one between 11 November and 9 December.",
           },
         ],
         footnote: "Supabase, PostHog and Google Play, as of 9 December 2026.",

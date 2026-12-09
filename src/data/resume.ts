@@ -104,7 +104,7 @@ export const RESUME_PRODUCT = {
   headline:
     "Product Management & UX Design · Marketing & Brand Strategy · AI-Native Product Builder",
   summary:
-    "Product, brand and marketing lead with 12+ years taking products to market. Built and launched four products in 2026, specifying, choosing the stack and directing coding agents such as Claude Code: InSpiritInTruth, a devotional app: 60 of 77 accounts used it, 117 generations never failed; tapa., a recipe app at 219 accounts with no paid spend; CaughtSlipping, a Chrome extension; and Hakkan, an AI research tool. Led Social Sweep at Innovatr from the build-versus-buy case to launch and upkeep, replacing a US$5,000-a-year licence; it now sells in every Innovatr membership. Earlier ran e-commerce end to end at Reka Afrika and iBags: suppliers, range, presentation and the online store. Brings the go-to-market depth product teams usually hire in: positioning, paid acquisition at roughly three times better cost per lead than the B2B median, and CRM and marketing automation.",
+    "Product, brand and marketing lead with 12+ years taking products to market. Built and launched four products in 2026, specifying, choosing the stack and directing coding agents such as Claude Code: InSpiritInTruth, a devotional app: 76 of 94 readers used it, 117 generations never failed; tapa., a recipe app at 220 accounts with no paid spend; CaughtSlipping, a Chrome extension; and Hakkan, an AI research tool. Led Social Sweep at Innovatr from the build-versus-buy case to launch and upkeep, replacing a US$5,000-a-year licence; it now sells in every Innovatr membership. Earlier ran e-commerce end to end at Reka Afrika and iBags: suppliers, range, presentation and the online store. Brings the go-to-market depth product teams usually hire in: positioning, paid acquisition at roughly three times better cost per lead than the B2B median, and CRM and marketing automation.",
 } as const;
 
 /**
@@ -590,9 +590,9 @@ export const PRODUCT_NOTES: Record<string, string> = {
   Hakkan:
     "Specified and directed an agentic research pipeline: multi-platform retrieval synthesised into a cited, source-grounded report, then generation in the user's own learned voice. Rebuilding the evidence filter took verified human sources from 29% of citations to 57%; anything the model inferred is flagged rather than hidden.",
   InSpiritInTruth:
-    "Retrieval-grounded generation against a fixed scripture corpus, with a ~77% verification pass: an app that quotes scripture cannot misquote it. Live on the App Store: 77 accounts, 60 used it, 117 generations, no failures, 5.0 rating, first paying subscriber.",
+    "Retrieval-grounded generation against a fixed scripture corpus, with a ~77% verification pass: an app that quotes scripture cannot misquote it. Live on the App Store: 94 readers, 76 used it, 117 generations, no failures, 5.0 rating, first paying subscriber.",
   "tapa.":
-    "Multimodal input (text, voice, vision) resolved into one constrained generation, with dietary rules enforced as hard constraints. Offline-first. Live: 219 accounts, 156 in the last four weeks, organically through Google Play.",
+    "Multimodal input (text, voice, vision) resolved into one constrained generation, with dietary rules enforced as hard constraints. Offline-first. Live: 220 accounts, 101 in the first nine days of December, organically through Google Play.",
   CaughtSlipping:
     "Local-first behavioural tracking: no account, no server, nothing leaves the device. Chrome Web Store since August 2026.",
 };

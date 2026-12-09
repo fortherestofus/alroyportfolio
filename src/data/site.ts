@@ -126,7 +126,7 @@ export const SECTIONS = [
     short: "Products",
     heading: "Products I've built",
     blurb:
-      "Four products I've built and run myself, from the first idea to the App Store and Chrome Web Store. Each card links to how it was built.",
+      "Four products I've built and run myself, from the first idea to the App Store, the Chrome Web Store and one still in beta. Figures are as of 9 December 2026; each card links to how it was built.",
   },
   {
     id: "case-studies",
