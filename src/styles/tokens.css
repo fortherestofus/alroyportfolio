@@ -167,6 +167,9 @@
   --color-skin: #b07a4e;
   --color-skin-shade: #8a5a37;
 
+  /* Icons sitting on the lightbox scrim, which is dark in both themes. */
+  --color-on-scrim: #f9f6f2;
+
   /* --- Spacing: 8pt grid (4pt half-steps) ------------------ */
   --space-1: 4px;
   --space-2: 8px;
@@ -188,6 +191,9 @@
   /* --- Frames & control heights ---------------------------- */
   --frame-logo: 40px; /* list-row logo square */
   --frame-logo-lg: 48px; /* featured logo square */
+  --frame-mark-w: 110px; /* event logo card, one width for every lockup */
+  --frame-mark-h: 52px; /* event logo card height */
+  --frame-mark-img-h: 30px; /* tallest lockup; the rest centre at this height */
   --avatar-profile: 160px; /* profile photo, desktop */
   --avatar-profile-sm: 120px; /* profile photo, mobile */
   --control-lg: 48px; /* primary button, input */

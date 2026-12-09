@@ -130,7 +130,7 @@ export const PRODUCTS: Product[] = [
     description:
       "A devotional app that writes a devotional for what you're going through, alongside the daily readings and the full Bible. There's no feed and no ads.",
     status: "Live",
-    proof: "131 monthly active users · 5.0 on the App Store",
+    proof: "60 of 77 people used it · 117 generations, none failed",
     platform: "iOS and Android",
     link: {
       url: "https://apps.apple.com/app/inspiritintruth-devotional/id6795657774",
@@ -154,9 +154,9 @@ export const PRODUCTS: Product[] = [
         "The devotional has not changed in generations: one text, written for everyone. The communal side of faith is well served. The personal side gets a template.",
       approach:
         "Share what you're carrying and get a devotional rooted in scripture, fact-checked before you read it. The home screen learns the themes you return to.",
-      /* RevenueCat and App Store Connect, read 3 Nov 2026. */
+      /* Supabase, PostHog and App Store Connect. As of 9 Dec 2026. */
       result:
-        "131 active users in the last 28 days, two paying subscribers in its first two months, and a 5.0 App Store rating from six reviews.",
+        "77 accounts since the App Store launch in late August, and 60 of them used it. 117 personal devotionals were generated for 39 people, none of them failing, and 110 were read by 25 people, 4.4 each. 5.0 from five ratings, and the first paying subscriber.",
     },
     caseStudy: "inspiritintruth",
     shots: [
@@ -193,7 +193,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Type, say or photograph what's in your kitchen and get a recipe back that fits your diet.",
     status: "Live",
-    proof: "47 monthly active users",
+    proof: "219 accounts · 71% arrived last month",
     platform: "iOS and Android",
     link: {
       url: "https://apps.apple.com/app/tapa-cook-what-you-have/id6795631556",
@@ -217,9 +217,9 @@ export const PRODUCTS: Product[] = [
         "Deciding what to eat is the daily tax on being an adult. Recipe sites answer it with fifty results.",
       approach:
         "Cook with what you have. Type, talk or snap the fridge; dietary choices are set once and enforced every time.",
-      /* RevenueCat, read 3 Nov 2026. */
+      /* Supabase, PostHog and Google Play. As of 9 Dec 2026. */
       result:
-        "47 active users in the last 28 days. The free tier was set from how often people actually cook, not from hope, so the upgrade lands at a real moment of need.",
+        "219 accounts since launch, and 156 of them arrived in the last four weeks, organically through Google Play with no paid spend. Signups went 19, 28, 67, then 100 in the first nine days of December. 258 recipes were cooked by 71 people, 2.65 each. First paying subscriber.",
     },
     caseStudy: "tapa",
     shots: [
@@ -239,7 +239,7 @@ export const PRODUCTS: Product[] = [
     description:
       "A Chrome extension that tracks where your browsing time goes, calls out procrastination and warns you when you're overworking. All data stays on your device.",
     status: "Live",
-    proof: "183 installs, one uninstall",
+    proof: "Live since August 2026 · nothing leaves your browser",
     platform: "Chrome extension",
     link: {
       url: "https://chromewebstore.google.com/detail/ncepfdipljmhbhehjegfemndcgaclnlg",
@@ -261,9 +261,9 @@ export const PRODUCTS: Product[] = [
         "Screen-time tools live on the phone and only nag the distracted. The browser is where work and distraction both happen, and nobody warns the overworked.",
       approach:
         "Hold both accountable: track where the hours go and call you out, then flip to Caught Grinding when productive turns into overworking.",
-      /* Chrome Web Store developer dashboard, 6 May – 1 Nov 2026. */
+      /* Chrome Web Store developer dashboard. As of 9 Dec 2026. */
       result:
-        "183 installs and one uninstall in its first six months: 99% kept it. No account, no server, everything stays on your device.",
+        "No account, no server, no telemetry: every hour it tracks stays in chrome.storage. Four weekly users in its first four months, and all four keep it enabled.",
     },
     caseStudy: "caughtslipping",
     shots: [

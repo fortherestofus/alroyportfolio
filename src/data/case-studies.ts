@@ -1111,7 +1111,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: "Three InSpiritInTruth screens: the devotionals library, the home screen, and the in-app Bible.",
     },
     summary:
-      "A devotional app that writes a devotional for what you're going through and checks every scripture reference. 131 active users and a 5.0 App Store rating.",
+      "A devotional app that writes a devotional for what you're going through and checks every scripture reference. 60 of its 77 accounts have used it, and every one of 117 generations succeeded.",
     description:
       "Made for people at every stage of faith. It keeps the shared daily readings and adds personal devotionals.",
     tags: ["Product build", "Personalisation", "UX", "AI engineering"],
@@ -1189,22 +1189,22 @@ export const CASE_STUDIES: CaseStudy[] = [
           "It's early, and the main question is whether people want a devotional written for them.",
         items: [
           {
-            value: "131",
-            label: "Active users in the last 28 days",
-            context: "Across iOS and Android, from launch in late August.",
+            value: "77",
+            label: "Accounts since launch",
+            context: "App Store, from 27 August to 9 December 2026.",
           },
           {
-            value: "5.0",
-            label: "App Store rating, six reviews",
-            context: "Four of the six reviews mention its simplicity and two the personalisation.",
+            value: "60",
+            label: "Of them used it",
+            context: "78% of accounts activated; 25 people read 110 devotionals between them.",
           },
           {
-            value: "2",
-            label: "Paying subscribers in two months",
-            context: "Since launch in late August, with a useful free tier.",
+            value: "117",
+            label: "Generations, none failed",
+            context: "Personal devotionals written for 39 people, each verified against scripture.",
           },
         ],
-        footnote: "RevenueCat and App Store Connect, read 3 November 2026.",
+        footnote: "Supabase, PostHog and App Store Connect, as of 9 December 2026.",
       },
       {
         id: "screens",
@@ -1274,6 +1274,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       { id: "why", label: "Why it exists" },
       { id: "simple", label: "Design choices" },
       { id: "fair", label: "Free tier" },
+      { id: "signal", label: "Early signal" },
       { id: "screens", label: "The screens" },
     ],
     blocks: [
@@ -1343,6 +1344,31 @@ export const CASE_STUDIES: CaseStudy[] = [
           "Upgrade messages are generated from the same settings that enforce the limits, so they always match what the app does.",
       },
       {
+        id: "signal",
+        kind: "metrics",
+        heading: "Early signal",
+        intro:
+          "Three months in, the question is whether anyone finds it. Through Google Play, with no paid spend, they are.",
+        items: [
+          {
+            value: "219",
+            label: "Accounts",
+            context: "204 of them since the store launch on 8 September 2026.",
+          },
+          {
+            value: "71%",
+            label: "Arrived in the last four weeks",
+            context: "156 of the 219 accounts, with no paid spend.",
+          },
+          {
+            value: "258",
+            label: "Recipes generated",
+            context: "By 71 people, 2.65 recipes each.",
+          },
+        ],
+        footnote: "Supabase, PostHog and Google Play, as of 9 December 2026.",
+      },
+      {
         id: "screens",
         kind: "gallery",
         heading: "The screens",
@@ -1374,14 +1400,14 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "caughtslipping",
     name: "CaughtSlipping",
     kind: "product",
-    dates: "May 2026 – Jul 2026",
+    dates: "May 2026 – present",
     hero: {
       image: "products/caught-today.jpg",
       alt: "CaughtSlipping's daily verdict: a shame meter, today's total, and a per-site breakdown sorted worst first.",
       device: "panel",
     },
     summary:
-      "A Chrome extension that tracks browsing time and flags both procrastination and overwork. 183 installs and one uninstall, with no account or server.",
+      "A Chrome extension that tracks browsing time and flags both procrastination and overwork. No account, no server, nothing leaves the browser.",
     description:
       "Phones report screen time, but laptops, where most work and distraction happen, usually don't. CaughtSlipping tracks where your browsing hours go and comments on them with a sarcastic tone.",
     tags: ["Product build", "Chrome extension", "Behaviour design", "Privacy"],
