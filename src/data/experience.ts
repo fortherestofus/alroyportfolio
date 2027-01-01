@@ -75,7 +75,7 @@ export const EXPERIENCE: Role[] = [
     dates: "2018 – Present",
     note: "Brand strategy, digital marketing, creative direction, video production and training for clients, alongside building and launching my own software products.",
     highlights: [
-      "Built and launched four products end to end: InSpiritInTruth and tapa. (iOS apps on the App Store), CaughtSlipping (Chrome extension) and Hakkan (AI research tool).",
+      "Built and launched four products end to end: InSpiritInTruth and tapa. (mobile apps on the App Store and Google Play), CaughtSlipping (Chrome extension) and Hakkan (AI research tool).",
       "Art direction and content direction for Jenna Clifford, the event video for the IAB Bookmark Awards, and a staff training video for Total Sports, produced end to end.",
       "Digital marketing training and consulting for Meta, the IFC (World Bank Group) and iHub.",
       "Founded Filosofee, a streetwear label: range design, e-commerce store and payments, the photoshoot and the go-to-market.",

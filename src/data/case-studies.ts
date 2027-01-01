@@ -1256,7 +1256,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: "Three tapa. screens: entering what is in the fridge, the home screen, and a finished recipe.",
     },
     summary:
-      "A recipe app that suggests one meal from the ingredients you have, within your dietary rules. 220 accounts, 215 of them after the 8 September Google Play launch, with no paid spend.",
+      "A recipe app that suggests one meal from the ingredients you have, within your dietary rules. 341 cooks since September, with no ads and no promotion beyond organic advocacy.",
     description:
       "It answers one question: “What can I cook with this?” Type, say or photograph your ingredients and get one recipe back.",
     tags: ["Product build", "UX", "Simplicity", "Pricing"],
@@ -1349,26 +1349,26 @@ export const CASE_STUDIES: CaseStudy[] = [
         kind: "metrics",
         heading: "Early signal",
         intro:
-          "Three months in, the question is whether anyone finds it. Google Play answers that: no paid spend, and the biggest month yet is nine days old.",
+          "Since launching in September, the question has been whether anyone finds it. No ads and no paid promotion: growth has come from organic advocacy, and December was the biggest month yet.",
         items: [
           {
-            value: "220",
-            label: "Accounts",
+            value: "341",
+            label: "Cooks",
             context:
-              "No paid spend. 215 of them arrived after the 8 September 2026 Google Play launch.",
+              "222 joined in December. No ads or paid promotion; growth came from organic advocacy.",
           },
           {
-            value: "101",
-            label: "Joined in the first 9 days of December",
+            value: "222",
+            label: "Joined in December",
             context: "September had 19, October 28 and November 67.",
           },
           {
-            value: "258",
+            value: "366",
             label: "Recipes generated",
-            context: "By 75 accounts; 57 of them generated one between 11 November and 9 December.",
+            context: "By 109 accounts; 111 saved and 40 marked cooked.",
           },
         ],
-        footnote: "Supabase, PostHog and Google Play, as of 9 December 2026.",
+        footnote: "Supabase admin panel, as of 1 January 2027.",
       },
       {
         id: "screens",
